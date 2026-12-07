@@ -1,6 +1,5 @@
 <!DOCTYPE html>
 <html lang="en">
-<html>
 	<head>
 		<title>Andrew Stevenson</title>
 
@@ -30,19 +29,33 @@
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
 	</head>
 	<body class="home">
+		<header class="site-banner" id="site-banner">
+			<a href="#top" class="banner-name">Andrew Stevenson</a>
+			<nav class="banner-nav">
+				<a href="#about" class="banner-link">About</a>
+				<a href="#projects" class="banner-link">Projects</a>
+				<span class="banner-divider"></span>
+				<a href="https://github.com/Andrew-Stevenson" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa fa-github"></i></a>
+				<a href="https://www.linkedin.com/in/andrew-stevenson-985968174/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa fa-linkedin-square"></i></a>
+				<a href="https://avonate.itch.io/" target="_blank" rel="noopener" aria-label="itch.io"><i class="itch-icon"></i></a>
+			</nav>
+		</header>
 		<div class="container-flex">
-			<section class="title-section">
+			<section class="title-section" id="top">
 				<div class="title-container">
 					<div class="title-group" id="title-section">
 						<h1 class="title">Andrew Stevenson</h1>
 						<span class="line"></span>
 						<div class="icon-group">
-							<a href="https://github.com/Andrew-Stevenson"><i class="fa fa-github fa-3x"></i></a>
+							<a href="https://github.com/Andrew-Stevenson" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa fa-github fa-3x"></i></a>
+							<a href="https://www.linkedin.com/in/andrew-stevenson-985968174/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa fa-linkedin-square fa-3x"></i></a>
+							<a href="https://avonate.itch.io/" target="_blank" rel="noopener" aria-label="itch.io"><i class="itch-icon fa-3x"></i></a>
 						</div>
 					</div>
 				</div>
+				<a href="#about" class="scroll-cue" aria-label="Scroll to content"><i class="fa fa-angle-down"></i></a>
 			</section>
-			<section class="about-section">
+			<section class="about-section" id="about">
 				<h1 class="section-header">About</h1>
 				<span class="line"></span>
 				<p class="gradient-box">
@@ -54,35 +67,77 @@
 						<br />
 						Hi! My name is Andrew Stevenson. I'm a Software Engineer based in Manchester, UK, who likes solving difficult problems and building cool things!
 						<br /> <br />
-						I have experience with Java and C#, and I've also worked with a bunch of different technologies including Sping Boot, ASP.NET, AWS, and SQL Server.
+						I have experience with Java and C#, and I've also worked with a bunch of different technologies including Spring Boot, ASP.NET, AWS, and SQL Server.
 						I can even put an alright website together!
 						<br /> <br />
 						When I'm not working on that, I enjoy throwing games together, especially for jams. You can find some of my favourites below.
 					</p>
 				</div>
 			</section>
-			<section class="project-section">
+			<section class="project-section" id="projects">
 				<div class="project-title">
 					<h1 class="section-header">Projects</h1>
 					<span class="line"></span>
 				</div>
-				<div class="project project-ta" data-sal-duration="1200" data-sal="slide-up" data-sal-delay="10" data-sal-easing="ease-out-cubic">
-					<img src="./images/TimeAndAgainTitle.png" alt="Time and Again" class="title-image">
-					<br />
-					<img src="./images/TimeAndAgain.png" alt="Time and Again" class="title-image">
-					<p class="project-text">
-						Time and Again is a tile-based puzzle game, which was developed with unity in 1 week for the Brackeys game jam 2020.2.
-						It was placed 5th out of over 1,800 games submitted by over 8,800 participants. At the time
-						this was the 2nd largest game jam ever hosted by Itch.io.
-					</p>
-				</div>
-				<div class="project project-hr" data-sal-duration="1200" data-sal="slide-up" data-sal-delay="10" data-sal-easing="ease-out-cubic">
-					<h2 class="project-hr-title">Honourable Retreat</h2>
-					<div class="project-hr-bg"></div>
-					<p class="project-text">
-						Honourable Retreat is a puzzle game about trying to escape a dungeon. It was created using unity in 48 hours for the GMTK game jame 2020 by Andrew Stevenson
-						and Sam Bell.
-					</p>
+				<div class="project-grid">
+					<div class="project-wrap" data-sal-duration="1200" data-sal="slide-up" data-sal-delay="10" data-sal-easing="ease-out-cubic">
+						<a class="project project-to" href="https://avonate.itch.io/twentyone" target="_blank" rel="noopener">
+							<div class="project-to-thumb">
+								<canvas class="project-to-bg" id="twentyone-bg"></canvas>
+								<h2 class="project-to-title">twentyone</h2>
+								<span class="to-piece to-piece-4" style="--x: 83; --y: 83; --s: 3.72; --r: -0.0846rad">4</span>
+								<span class="to-piece to-piece-right to-piece-bottom to-piece-5" style="--x: 556; --y: 466; --s: 5.33; --r: -0.0346rad">5</span>
+								<span class="to-piece to-piece-right to-piece-3" style="--x: 610; --y: -15; --s: 5.79; --r: 0.2618rad">3</span>
+								<span class="to-piece to-piece-bottom to-piece-2" style="--x: 71; --y: 504; --s: 5.86; --r: 0.0886rad">2</span>
+							</div>
+							<p class="project-text">
+								"twentyone" is a minimalist puzzle game, built with Godot in 4 days for the GMTK game jam 2026. It's all about matching numbers and building chains, whilst trying to hit a new high score.
+							</p>
+							<span class="project-cta">Play on itch.io <i class="fa fa-external-link"></i></span>
+						</a>
+					</div>
+					<div class="project-wrap" data-sal-duration="1200" data-sal="slide-up" data-sal-delay="150" data-sal-easing="ease-out-cubic">
+						<a class="project project-ttv" href="https://avonate.itch.io/through-the-vault" target="_blank" rel="noopener">
+							<div class="project-media">
+								<img src="./images/ThroughTheVaultTitle.png" alt="Through the Vault" class="ttv-image ttv-title">
+								<img src="./images/ThroughTheVault.png" alt="" class="ttv-image ttv-scene">
+							</div>
+							<p class="project-text">
+								Through the Vault is a puzzle game about freeing all of the Wardens in a level to open the gateway, while any Warden
+								with a direct line of sight moves towards you. It was developed with unity in 1 week for the Brackeys game jam 2021.2,
+								for the theme "Let There Be Chaos".
+							</p>
+							<span class="project-cta">Play on itch.io <i class="fa fa-external-link"></i></span>
+						</a>
+					</div>
+					<div class="project-wrap" data-sal-duration="1200" data-sal="slide-up" data-sal-delay="10" data-sal-easing="ease-out-cubic">
+						<a class="project project-ta" href="https://avonate.itch.io/time-and-again" target="_blank" rel="noopener">
+							<div class="project-media">
+								<img src="./images/TimeAndAgainTitle.png" alt="Time and Again" class="title-image">
+								<br />
+								<img src="./images/TimeAndAgain.png" alt="Time and Again" class="title-image">
+							</div>
+							<p class="project-text">
+								Time and Again is a tile-based puzzle game, which was developed with unity in 1 week for the Brackeys game jam 2020.2.
+								It was placed 5th out of over 1,800 games submitted by over 8,800 participants. At the time
+								this was the 2nd largest game jam ever hosted by Itch.io.
+							</p>
+							<span class="project-cta">Play on itch.io <i class="fa fa-external-link"></i></span>
+						</a>
+					</div>
+					<div class="project-wrap" data-sal-duration="1200" data-sal="slide-up" data-sal-delay="150" data-sal-easing="ease-out-cubic">
+						<a class="project project-hr" href="https://avonate.itch.io/honourable-retreat" target="_blank" rel="noopener">
+							<div class="project-media">
+								<h2 class="project-hr-title">Honourable Retreat</h2>
+								<div class="project-hr-bg"></div>
+							</div>
+							<p class="project-text">
+								Honourable Retreat is a puzzle game about trying to escape a dungeon. It was created using unity in 48 hours for the GMTK game jam 2020 by Andrew Stevenson
+								and Sam Bell.
+							</p>
+							<span class="project-cta">Play on itch.io <i class="fa fa-external-link"></i></span>
+						</a>
+					</div>
 				</div>
 			</section>
 		</div>
