@@ -459,8 +459,8 @@ section[id] {
     height: 0.86em;
     vertical-align: -0.07em;
     background-color: currentColor;
-    -webkit-mask: url('https://cdn.jsdelivr.net/npm/simple-icons@13/icons/itchdotio.svg') center / 100% auto no-repeat;
-    mask: url('https://cdn.jsdelivr.net/npm/simple-icons@13/icons/itchdotio.svg') center / 100% auto no-repeat;
+    -webkit-mask: url('./images/itchdotio.svg') center / 100% auto no-repeat;
+    mask: url('./images/itchdotio.svg') center / 100% auto no-repeat;
 }
 
 .scroll-cue {
