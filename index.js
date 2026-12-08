@@ -21,7 +21,10 @@ function SetupInitialTimeline() {
           translateY: [-20,0],
           easing: "easeOutBack",
           duration: 600,
-          offset: '-=550'
+          offset: '-=550',
+          complete: () => {
+             document.querySelector(".icon-group").style.transform = "";
+          }
        })
 }
 
